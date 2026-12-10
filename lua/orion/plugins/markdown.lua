@@ -33,8 +33,8 @@ return {
     build = "build.lua",
     cmd = "MdServer",
     keys = {
-      { "<leader>cm", "<cmd>MdServer open<cr>", desc = "markdown project server" },
-      { "<leader>cM", "<cmd>MdServer open!<cr>", desc = "markdown project server (network)" },
+      { "<leader>cm", "<cmd>MdServer toggle<cr>", desc = "markdown project server" },
+      { "<leader>cM", "<cmd>MdServer toggle!<cr>", desc = "markdown project server (network)" },
     },
     opts = {},
   },
